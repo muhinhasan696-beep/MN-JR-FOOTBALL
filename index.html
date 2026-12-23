@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MN JR FOOTBALL NEYMAR</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#07120e;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:#10251b;padding:22px 12px;
+ text-align:center;border-bottom:2px solid #00e676;
+}
+h1{color:#00e676;font-size:23px}
+header p{color:#bbb}
+nav{display:flex;justify-content:space-around;
+ background:#10251b;padding:13px 2px}
+nav button{
+ background:#00c853;color:#001b0c;
+ border:0;padding:10px;border-radius:8px;
+ font-weight:bold;
+}
+main{padding:15px}
+.card{
+ background:#14271e;padding:18px;
+ border-radius:13px;margin:15px 0;
+ border:1px solid #28543b;
+}
+h2{color:#00e676}
+.match{
+ display:flex;justify-content:space-around;
+ align-items:center;text-align:center;
+ font-size:18px;font-weight:bold;
+}
+.score{font-size:26px;color:#00e676}
+.small{color:#aaa;font-size:13px}
+.action{
+ background:#00c853;color:#001b0c;
+ padding:12px;border:0;border-radius:8px;
+ font-weight:bold;width:100%;
+}
+footer{text-align:center;padding:20px;color:#aaa}
+</style>
+</head>
+<body>
+
+<header>
+<h1>⚽ MN JR FOOTBALL NEYMAR</h1>
+<p>Football Live Score & Official Streaming</p>
+</header>
+
+<nav>
+<button onclick="show('home')">হোম</button>
+<button onclick="show('live')">লাইভ</button>
+<button onclick="show('video')">ভিডিও</button>
+</nav>
+
+<main>
+<section id="home">
+<div class="card">
+<h2>🔥 স্বাগতম!</h2>
+<p>Welcome to MN JR FOOTBALL NEYMAR</p>
+<p>তোমার নিজের ফুটবল জগৎ!</p>
+</div>
+<div class="card">
+<h2>⚽ ফুটবল লাইভ স্কোর</h2>
+<p>লাইভ ম্যাচের তথ্য এখানে দেখা যাবে।</p>
+<p class="small">লাইভ স্কোর চালু করতে নির্ভরযোগ্য ডেটা API যুক্ত করতে হবে।</p>
+</div>
+<div class="card">
+<h2>📺 অফিসিয়াল লাইভ ভিডিও</h2>
+<p>অনুমোদিত সম্প্রচার লিংক এখানে থাকবে।</p>
+</div>
+</section>
+
+<section id="live" style="display:none">
+<div class="card">
+<h2>⚽ Live Football</h2>
+<p>লাইভ স্কোর শিগগিরই যুক্ত করা হবে।</p>
+<p class="small">এটি এখনো ডেমো সংস্করণ।</p>
+</div>
+</section>
+
+<section id="video" style="display:none">
+<div class="card">
+<h2>📺 Official Football Video</h2>
+<p>বৈধ ফুটবল ভিডিও ও লাইভ সম্প্রচারের লিংক এখানে যুক্ত হবে।</p>
+<a href="https://www.fifa.com/" target="_blank">
+<button class="action">FIFA Official Website</button>
+</a>
+</div>
+</section>
+</main>
+
+<footer>
+<p>© 2026 MN JR FOOTBALL NEYMAR</p>
+<p>Made with ❤️ for Football Fans</p>
+</footer>
+
+<script>
+function show(page){
+ document.getElementById('home').style.display='none';
+ document.getElementById('live').style.display='none';
+ document.getElementById('video').style.display='none';
+ document.getElementById(page).style.display='block';
+}
+</script>
+</body>
+</html>
+
